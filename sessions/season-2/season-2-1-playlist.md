@@ -36,10 +36,11 @@
 | 9 | The Battle of Hoth — John Williams (Empire Strikes Back) | [Search](https://music.youtube.com/search?q=John+Williams+Battle+of+Hoth+Empire+Strikes+Back) |
 
 ### Encounter 2 — Sedi Fisk's Manor (Womp Rats)
-| # | Track | YouTube |
-|---|---|---|
-| 10 | The Emperor's Theme — John Williams (Return of the Jedi) | [Search](https://music.youtube.com/search?q=John+Williams+Emperor+Theme+Return+Jedi+soundtrack) |
-| 11 | Night Ambush — Michael Giacchino (Rogue One) | [Search](https://music.youtube.com/search?q=Michael+Giacchino+Night+Ambush+Rogue+One+Star+Wars) |
+| #   | Track                                                    | YouTube                                                                                         |
+| --- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| 10  | The Emperor's Theme — John Williams (Return of the Jedi) | [Search](https://music.youtube.com/search?q=John+Williams+Emperor+Theme+Return+Jedi+soundtrack) |
+| 11  | Night Ambush — Michael Giacchino (Rogue One)             | [Search](https://music.youtube.com/search?q=Michael+Giacchino+Night+Ambush+Rogue+One+Star+Wars) |
+|     |                                                          |                                                                                                 |
 
 ### Encounter 3a — The Oasis (Peaceful arrival)
 | # | Track | YouTube |

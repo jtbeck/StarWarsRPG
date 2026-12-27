@@ -36,7 +36,7 @@ He staffs his syndicate with veterans from the losing side, people like Captain 
 
 ## Relationship to the Crew
 
-The crew ran jobs for Vorne until a run of ryll was lost to Imperial Customs. They kept his 10,000-credit grease fund, and he sold them out to the Empire. He doesn't know his own cargo master, [Kesk Rallo](../sessions/season-2/the-vorne-job.md#kesk-rallo--vornes-cargo-master), set the whole thing up.
+The crew ran jobs for Vorne until a run of ryll was lost to Imperial Customs. They kept his 10,000-credit grease fund, and he sold them out to the Empire. He doesn't know his own cargo master, [Kesk Rallo](kesk-rallo.md), set the whole thing up.
 
 ## Stats
 

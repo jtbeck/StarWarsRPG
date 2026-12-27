@@ -57,7 +57,7 @@ The fun is in *how*. A bad roll doesn't break the story. It makes it a funnier o
 | Dooble | Along for the job. NPC, or hand him to whoever wants a second character. |
 | Henry | Not there yet. Listening at the fire. |
 | Torbek | Not there yet. On watch on the ridge. |
-| Graff Raster | Not there. **His player can guest-star as [Kesk Rallo](#kesk-rallo--vornes-cargo-master)**, Vorne's minder on the job. See the secret card below. |
+| Graff Raster | Not there. **His player can guest-star as [Kesk Rallo](../../npcs/kesk-rallo.md)**, Vorne's minder on the job. See [his secret card](../../npcs/kesk-rallo.md#secret-card--for-graffs-player). |
 
 **Wounds** taken in the flashback don't carry over. **Character Points** spent in the flashback stay spent. Award CP at the end of the session as normal.
 
@@ -108,7 +108,7 @@ Vorne's mechanics will fit the *Centennial Duck* with a **Hidden** compartment f
 
 Each ton hidden costs **5 tons** of cargo space. If more than 20% of a ship's hold goes to compartments, customs gets suspicious just from the math. One ton of ryll uses 5 of the *Duck's* 100 tons, so this one is fine.
 
-**Gune** can supervise the install. On a Moderate *space transports repair* or *Perception*, he notices one of Vorne's mechanics fit something extra into the compartment lining: a **pulse beacon**, the kind you'd use to find a crate floating in space. Vorne's people say it's standard: *"In case you have to drop it. We'd want it back."* That's true. It's also how [Kesk](#kesk-rallo--vornes-cargo-master) plans to steal it.
+**Gune** can supervise the install. On a Moderate *space transports repair* or *Perception*, he notices one of Vorne's mechanics fit something extra into the compartment lining: a **pulse beacon**, the kind you'd use to find a crate floating in space. Vorne's people say it's standard: *"In case you have to drop it. We'd want it back."* That's true. It's also how [Kesk](../../npcs/kesk-rallo.md) plans to steal it.
 
 > **Optional, recommended:** let the compartment survive the flashback. The *Duck* still has it in the present day, a 1-ton Hidden space nobody has used since. It's useful when [Babel Torsch](../../npcs/babel-torsch.md) boards them at Travnin. If you keep it, add it to the [ship sheet](../../ships/centennial-duck.md).
 
@@ -135,7 +135,7 @@ A ship running empty to a mining station draws attention. The crew needs **legit
 >
 > *"Vorne prefers the Kreel Spiral. Quieter."*
 
-**[Kesk Rallo](#kesk-rallo--vornes-cargo-master)** is Vorne's cargo master. He rides along to guard Vorne's goods. He has his own plan.
+**[Kesk Rallo](../../npcs/kesk-rallo.md)** is Vorne's cargo master. He rides along to guard Vorne's goods. He has his own plan.
 
 ### Mechanic: Choosing a Route
 
@@ -276,29 +276,13 @@ Go straight into [The Night Attack](exploring-the-wastes.md#the-night-attack).
 
 ## Kesk Rallo — Vorne's Cargo Master
 
-A [Duros](https://starwars.fandom.com/wiki/Duros/Legends) spacer, long and quiet, with a grey flight coat and a habit of tapping on whatever's nearest him. He has worked for Vorne for nine years and has been stealing from him for six.
+A quiet [Duros](https://starwars.fandom.com/wiki/Duros/Legends) spacer who has worked for Vorne for nine years and has been stealing from him for six. He set up this job. Full profile, stats, and the **secret card for Graff's player**: [Kesk Rallo](../../npcs/kesk-rallo.md).
 
 | DEX | KNO | MEC | PER | STR | TEC |
 |---|---|---|---|---|---|
 | 3D | 2D+2 | 3D+2 | 3D | 2D+1 | 3D |
 
-Blaster 4D+1, dodge 4D, streetwise 4D, astrogation 5D, space transports 5D, con 5D, sneak 4D, computer programming/repair 4D, security 4D. Hold-out blaster (3D+2), datapad, a second comlink he never mentions.
-
-### Secret Card — For Graff's Player
-
-*Hand this over privately if Graff's player guest-stars as Kesk.*
-
-> **You are Kesk Rallo.** You're going to steal Vorne's ryll, and these smugglers are going to take the blame.
->
-> - Lieutenant Arvel Doss of Imperial Customs is waiting at the end of the Kreel Spiral. You've paid him. He gets half.
-> - If the crew takes a different route, send Doss their heading. Do it quietly.
-> - If they jettison the cargo, the beacon in the compartment will lead your people to it. If Doss seizes it, he hands it to you later.
-> - You want the 10,000-credit grease fund back too, so you can skim it on the way to Vorne.
-> - **Don't get caught.** If they work it out, survive. Lie, beg, make a deal.
->
-> Your goal isn't to beat the other players. Your goal is to make them believe this was bad luck. You're allowed to play to lose.
-
-Graff in the present day knows nothing about any of this. If the player would rather not keep a secret from the table, the GM runs Kesk instead and the scenes play the same way.
+Blaster 4D+1, astrogation 5D, space transports 5D, con 5D, sneak 4D. Hold-out blaster (3D+2).
 
 ---
 
