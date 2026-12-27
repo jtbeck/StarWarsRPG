@@ -13,7 +13,7 @@
 |---|---|
 | **System** | Star Wars RPG, West End Games (2nd Ed, D6) |
 | **Module** | Tatooine Manhunt (WEG40005, 1988) |
-| **Current Day** | Night of Day 2 / Dawn of Day 3 |
+| **Current Day** | Day 4: in the pass to Tusken Fort |
 | **Hard Deadline** | Star Destroyer *Relentless* arrives end of Day 4 |
 
 ### The Mission
@@ -65,7 +65,7 @@ Every PC write-up has a **Rap Sheet**: a running history of infractions and pena
 | [Captain Bora](pcs/captain-bora.md) | ●○○ 1 | 250 cr |
 | [Indie](pcs/indie.md) | ●○○ 1 | 250 cr |
 | [Gune](pcs/gune.md) | ●○○ 1 | 250 cr |
-| [Graff Raster](pcs/graff-raster.md) | ○○○ 0 | None (GM ruling) |
+| [Graff Raster](pcs/graff-raster.md) | ○○○ 0 | None (not in Mos Eisley; at Tusken Fort) |
 | [Henry](pcs/henry.md) | ●○○ 1 | 500 cr |
 | [Torbek](pcs/torbek.md) | ●○○ 1 | 500 cr |
 | [Eck](pcs/eck.md) | ○○○ 0 | None (stayed outside) |
@@ -105,7 +105,8 @@ The crew's shared credits. Personal funds stay on each character sheet. **Goal:*
 | Session                                                                                | Title                                                   | Day          | Status                                          |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------- | ------------ | ----------------------------------------------- |
 | [The Jailbreak](sessions/season-2/jailbreak.md)                                        | Break Henry out of Mos Eisley jail                      | Night, Day 2 | Played: Henry and Torbek freed, alarm triggered |
-| [Season 2 Episode 2 — Exploring the Wastes](sessions/season-2/exploring-the-wastes.md) | Into the desert with Old Arno                           | Day 3        | **← NEXT**                                      |
+| [Season 2 Episode 2 — Exploring the Wastes](sessions/season-2/exploring-the-wastes.md) | Into the desert with Old Arno                           | Day 3        | Played: Old Arno killed by krayt dragons; Zardra's night attack on the Oasis |
+| Season 2 Episode 3 — In the Shadow of the Bantha ([crawl](sessions/season-2/season-2-3.crawl)) | Module Ep 6, Battle in the Desert | Day 4 | Lank's Farm, dying hunter, bantha stampede played. **← NEXT: Sand People ambush at the mouth of the pass** |
 | [Jabba's Bill](sessions/season-2/jabbas-bill.md)                                       | Bib Fortuna collects for Torbek. Scene insert for Ep 8. | Day 4 night  | Prepped                                         |
 | [The Resupply Bill](sessions/season-2/the-resupply-bill.md) | Docking Bay 94 invoice. Clue to Gune's stowaway. | Day 3 dawn + Day 4 night | Prepped |
 
@@ -158,8 +159,8 @@ The crew's shared credits. Personal funds stay on each character sheet. **Goal:*
 |---|---|
 | **Day 1** | [Kwenn Space Station](https://starwars.fandom.com/wiki/Kwenn_Space_Station) — Dana killed, escape |
 | **Day 2** | Arrive [Tatooine](https://starwars.fandom.com/wiki/Tatooine/Legends) · [Mos Eisley](https://starwars.fandom.com/wiki/Mos_Eisley/Legends) · Cantina ambush · Henry arrested |
-| **Day 3** | ← **YOU ARE HERE** · Jailbreak · Into the Wastes · [Krayt Dragons](https://starwars.fandom.com/wiki/Krayt_dragon/Legends) · The Oasis |
-| **Day 4** | Lank's Farm · [Tusken Raiders](https://starwars.fandom.com/wiki/Tusken_Raider/Legends) · [Tusken Fort](https://starwars.fandom.com/wiki/Tusken_Fort) · **Meet Graff Raster** · Betrayal |
+| **Day 3** | Jailbreak · Into the Wastes · [Krayt Dragons](https://starwars.fandom.com/wiki/Krayt_dragon/Legends) · The Oasis |
+| **Day 4** | ← **YOU ARE HERE** (in the pass, after the bantha stampede) · Lank's Farm · [Tusken Raiders](https://starwars.fandom.com/wiki/Tusken_Raider/Legends) · [Tusken Fort](https://starwars.fandom.com/wiki/Tusken_Fort) · **Meet Graff Raster** · Betrayal |
 | **Day 4 night** | Race to Mos Eisley · Stormtroopers · [IG-72](npcs/ig-72.md) |
 | **Day 5 dawn** | *Relentless* arrives · **Escape from Tatooine** · Space battle |
 

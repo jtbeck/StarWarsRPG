@@ -155,7 +155,6 @@ Per the template, a failed Jedi typically takes on a PC as a Force student. Graf
 | Day | Where | Infraction | Penalty | Status |
 |---|---|---|---|---|
 | Before campaign | Sector-wide | Wanted by the Empire. Captain Parlan of the *Relentless* issued a sector-wide reward notice for his capture and hired [Jodo Kast](../npcs/jodo-kast.md). *Why the Empire is after him now is deliberately left unexplained.* | **50,000 cr bounty** (alive; 10,000 dead). Dozens of bounty hunters on Tatooine, and a Star Destroyer en route. | Open |
-| Day 2, late night | Mos Eisley | Jailbreak: broke Henry and Torbek out of the police station. Set off the alarm and was caught on the station's security holocams. | None. No Mos Eisley bounty or Heat (GM ruling). | Closed |
 
 ---
 
